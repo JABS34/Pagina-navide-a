@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:wght@400;700&display=swap');
+
+:root {
+    --color-rojo: #C0392B;
+    --color-verde: #2ECC71;
+    --color-oro: #F1C40F;
+    --color-fondo: #ECF0F1;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-fondo);
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background-color: var(--color-rojo);
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive; 
+    font-size: 3em;
+    margin: 0;
+    text-shadow: 2px 2px var(--color-verde);
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.mensaje-principal p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    color: var(--color-rojo);
+}
+
+.acciones h2 {
+    color: var(--color-verde);
+    margin-bottom: 15px;
+}
+
+.acciones ul {
+    list-style-type: '🎄 '; 
+    padding-left: 0;
+    text-align: left;
+    display: inline-block; 
+}
+
+.acciones li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #ddd;
+}
+
+.countdown-section {
+    background-color: var(--color-verde);
+    color: white;
+}
+
+.countdown-section h2 {
+    color: var(--color-oro);
+}
+
+.timer {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.timer-box {
+    background-color: var(--color-rojo);
+    padding: 15px;
+    border-radius: 8px;
+    flex-basis: 22%; 
+    font-size: 0.9em;
+}
+
+.timer-box span {
+    display: block;
+    font-size: 3em;
+    font-weight: bold;
+    color: var(--color-oro);
+}
+
+footer {
+    background-color: var(--color-rojo);
+    color: white;
+    padding: 15px 0;
+    margin-top: 30px;
+    font-size: 0.9em;
+}
+
+footer p:last-child {
+    margin-top: 5px;
+    font-size: 0.8em;
+}
